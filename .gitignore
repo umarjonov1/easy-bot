@@ -1,0 +1,21 @@
+# Secrets: never upload
+.env
+.env.*
+*.key
+*.pem
+*.session
+*.session-journal
+
+# The team's data and backups: never upload
+*.db
+*.db-*
+backups/
+*.csv
+*.xlsx
+*.tgz
+
+# Not needed in the repository
+not used/
+__pycache__/
+*.pyc
+.DS_Store
